@@ -47,26 +47,27 @@
 <body>
 <main>
     <h1>StreamFuse Privacy Policy</h1>
-    <p class="updated">Effective date: October 20, 2026</p>
+    <p class="updated">Effective date: December 25, 2026</p>
 
     <p>
         This Privacy Policy explains how StreamFuse ("StreamFuse", "we", "us", or "our")
         collects, uses, shares, and protects information when you use the StreamFuse Android
-        application. StreamFuse helps users broadcast camera, microphone, or screen content to
-        an RTMP or RTMPS streaming destination selected and configured by the user.
+        application. StreamFuse helps users broadcast camera and microphone content to one or more
+        RTMP or RTMPS streaming destinations selected and configured by the user. StreamFuse is
+        free to use and is supported by advertising.
     </p>
 
     <h2>Information we collect</h2>
 
-    <h3>Camera, microphone, and screen content</h3>
+    <h3>Camera and microphone content</h3>
     <p>
         StreamFuse accesses the camera and microphone only after you grant the relevant Android
-        permissions. Screen content is captured only after you select screen sharing and approve
-        Android's system screen-capture prompt. This content is processed to provide preview,
-        effects, encoding, and livestream functionality. While a stream is active, the selected
-        video, audio, and screen content is transmitted to the RTMP or RTMPS destination that you
-        configure. We do not operate that destination and do not store a copy of your livestream
-        content on our own servers.
+        permissions. This content is processed on your device to provide preview, effects (such as
+        video filters, face masks, and voice changer), encoding, and livestream functionality.
+        Face detection used for face masks runs on your device and face data is not stored or sent
+        to us. While a stream is active, the video and audio are transmitted to the RTMP or RTMPS
+        destinations that you configure. We do not operate those destinations and do not store a
+        copy of your livestream content on our own servers.
     </p>
 
     <h3>Analytics and identifiers</h3>
@@ -78,26 +79,73 @@
         microphone, quality, filter, and voice controls), and technical information such as app
         version, device type, operating system, language, general region, and diagnostic or
         network information made available by the Firebase SDK. We do not send your stream key,
-        server URL, camera frames, microphone audio, or screen content to Firebase Analytics.
+        server URL, camera frames, or microphone audio to Firebase Analytics.
+    </p>
+
+    <h3>Crash reports</h3>
+    <p>
+        StreamFuse uses Firebase Crashlytics, a service provided by Google, to receive crash and
+        error reports so that we can find and fix problems. A crash report may include the state
+        of the app at the time of the crash, stack traces, device model, operating system version,
+        app version, available memory and storage, a Crashlytics installation identifier, and the
+        time of the crash. Crash reports do not include your stream key, server URL, camera
+        frames, or microphone audio.
+    </p>
+
+    <h3>Advertising</h3>
+    <p>
+        StreamFuse shows ads provided by Google AdMob, including banner ads, ads shown after some
+        livestream sessions end, and optional rewarded video ads that you can choose to watch to
+        unlock premium effects and quality for a limited time. Ads are never shown on top of an
+        active livestream and are not included in the content you broadcast. To deliver, measure,
+        and limit ads, and to prevent fraud, Google AdMob and its partners may collect and use
+        information such as your device's Advertising ID, IP address, device and app information,
+        approximate location derived from the IP address, and ad interactions (such as ad views
+        and clicks). Depending on your choices and location, ads may be personalized or
+        non-personalized.
+    </p>
+    <p>
+        Where required by law (for example, in the European Economic Area, the United Kingdom,
+        Switzerland, and certain U.S. states), StreamFuse uses Google's User Messaging Platform to
+        ask for your consent or present your privacy choices before ads are requested. When this
+        applies, you can review or change your choices at any time using the
+        <strong>Privacy settings</strong> option on the livestream screen. You can also reset or
+        delete your Advertising ID, or opt out of ads personalization, in your device's Android
+        settings.
     </p>
 
     <h3>Information stored on your device</h3>
     <p>
-        StreamFuse stores the random installation identifier, a first-open flag, and your selected
-        video-filter preference locally on your device. The server URL and stream key entered in
-        the current version are held for the active app session and are not saved by StreamFuse
-        after the app process ends. You can remove locally stored information by clearing the
-        app's storage or uninstalling the app.
+        StreamFuse stores the following information locally on your device:
+    </p>
+    <ul>
+        <li>the random installation identifier, a first-open flag, and your selected video-filter
+            preference;</li>
+        <li>streaming servers that you choose to save, including their name, server URL, and
+            stream key, and which saved servers you used most recently;</li>
+        <li>advertising-related settings, such as when premium features were unlocked, the number
+            of completed livestream sessions, and when a full-screen ad was last shown, used to
+            limit how often ads appear; and</li>
+        <li>your ad consent choices, stored by Google's User Messaging Platform.</li>
+    </ul>
+    <p>
+        Saved server URLs and stream keys stay on your device. They are not sent to us, to Firebase,
+        or to advertising providers, and they are excluded from Android cloud backup and
+        device-to-device transfer. They are only sent to the streaming server you select when you
+        start a livestream. You can delete a saved server in the app at any time, or remove all
+        locally stored information by clearing the app's storage or uninstalling the app.
     </p>
 
     <h2>How we use information</h2>
     <p>We use information described in this policy to:</p>
     <ul>
-        <li>provide camera, microphone, screen-sharing, encoding, and livestream features;</li>
+        <li>provide camera, microphone, encoding, and livestream features, including streaming to
+            several destinations at once;</li>
         <li>apply user-selected video and audio effects;</li>
-        <li>maintain app preferences;</li>
+        <li>save your streaming servers and app preferences;</li>
+        <li>show ads, unlock rewarded premium features, and limit how often ads appear;</li>
         <li>measure feature usage and improve app performance and usability;</li>
-        <li>detect, prevent, and address technical or security issues; and</li>
+        <li>diagnose crashes and detect, prevent, and address technical or security issues; and</li>
         <li>comply with legal obligations.</li>
     </ul>
 
@@ -106,14 +154,24 @@
     <ul>
         <li>
             <strong>User-selected streaming destinations.</strong> Livestream content and the
-            information needed to establish the stream are sent to the RTMP or RTMPS server you
-            configure. The destination provider's own privacy policy applies to its processing.
+            information needed to establish the stream, including the server URL and stream key,
+            are sent to the RTMP or RTMPS servers you configure. Each destination provider's own
+            privacy policy applies to its processing.
         </li>
         <li>
-            <strong>Google Firebase.</strong> Analytics and technical information is processed by
-            Google to provide Firebase Analytics. Learn more in
-            <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and
+            <strong>Google Firebase.</strong> Analytics, crash reports, and technical information
+            are processed by Google to provide Firebase Analytics and Firebase Crashlytics. Learn
+            more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and
             <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.
+        </li>
+        <li>
+            <strong>Google AdMob and advertising partners.</strong> Device identifiers, technical
+            information, and ad interaction data are collected and processed by Google and its
+            advertising partners to serve and measure ads. Learn more about
+            <a href="https://policies.google.com/technologies/partner-sites">how Google uses
+            information from apps that use its services</a> and
+            <a href="https://policies.google.com/technologies/ads">how Google uses information
+            for advertising</a>.
         </li>
         <li>
             <strong>Legal and safety reasons.</strong> We may disclose information when required
@@ -121,31 +179,38 @@
             security of the app.
         </li>
     </ul>
-    <p>We do not sell users' personal information.</p>
+    <p>
+        We do not sell users' personal information. Information collected by advertising
+        providers is used as described in their own privacy policies.
+    </p>
 
     <h2>Streaming security</h2>
     <p>
-        RTMPS provides encryption while livestream content is transmitted. Traditional RTMP does
-        not provide the same transport encryption. If your streaming provider supports RTMPS, we
-        recommend using it. You are responsible for protecting your stream key and for choosing a
-        trusted streaming destination.
+        RTMPS provides encryption while livestream content and stream keys are transmitted.
+        Traditional RTMP does not provide the same transport encryption. If your streaming
+        provider supports RTMPS, we recommend using it. Stream keys are hidden by default in the
+        app, but you are responsible for protecting your stream key, your device, and for choosing
+        trusted streaming destinations.
     </p>
 
     <h2>Permissions and user control</h2>
     <p>
         You can deny or revoke camera and microphone permissions in Android system settings.
-        StreamFuse cannot use those inputs without permission. Screen sharing requires a separate
-        Android confirmation and displays an ongoing notification while active. You can stop a
-        livestream or screen-sharing session from the app.
+        StreamFuse cannot use those inputs without permission. You can stop a livestream from the
+        app at any time, including while it is connecting or reconnecting. You can change your ad
+        consent choices through the in-app Privacy settings option where it is available, and
+        manage your Advertising ID in Android settings.
     </p>
 
     <h2>Data retention</h2>
     <p>
-        Locally stored preferences remain until you clear app data or uninstall StreamFuse.
-        Analytics data is retained according to the Firebase Analytics retention settings and
-        Google's applicable policies. StreamFuse does not retain livestream media on its own
-        servers. A streaming destination may retain content according to the settings you choose
-        and that provider's terms and privacy policy.
+        Locally stored preferences and saved servers remain until you delete them, clear app data,
+        or uninstall StreamFuse. Analytics data is retained according to the Firebase Analytics
+        retention settings, and crash reports are retained according to Firebase Crashlytics'
+        retention policy, together with Google's applicable policies. Advertising data is retained
+        by Google and its partners according to their policies. StreamFuse does not retain
+        livestream media on its own servers. A streaming destination may retain content according
+        to the settings you choose and that provider's terms and privacy policy.
     </p>
 
     <h2>Children's privacy</h2>
@@ -157,10 +222,11 @@
 
     <h2>Your choices and requests</h2>
     <p>
-        You may revoke permissions, clear local app storage, or uninstall the app at any time. For
-        privacy questions or requests relating to analytics data, contact us using the method
-        below. We may need information that reasonably allows us to identify the relevant app
-        installation while protecting other users from unauthorized requests.
+        You may revoke permissions, change your ad consent choices, reset your Advertising ID,
+        delete saved servers, clear local app storage, or uninstall the app at any time. For
+        privacy questions or requests relating to analytics or crash data, contact us using the
+        method below. We may need information that reasonably allows us to identify the relevant
+        app installation while protecting other users from unauthorized requests.
     </p>
 
     <h2>Changes to this policy</h2>
